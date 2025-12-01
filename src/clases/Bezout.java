@@ -1,3 +1,5 @@
+package clases;
+
 import java.util.ArrayList;
 
 public class Bezout {
@@ -55,12 +57,12 @@ public class Bezout {
                 finalBez.setY(last.getY()*finalBez.getX() + finalBez.getY());
             }
 
-            if(rastro) System.out.println("Se obtiene: " + finalBez + '\n');
+            if(rastro) System.out.println("Se obtiene: " + finalBez);
             sum++;
             this.x =  finalBez.getX();
             this.y = finalBez.getY();
         }
-        if(rastro) System.out.println("Ecuacion final: " + this);
+        System.out.println("Ecuacion particular: " + this);
     }
 
     @Override
